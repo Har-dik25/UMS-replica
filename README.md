@@ -80,7 +80,3 @@ The backend exposes **109 API endpoints** covering:
 - CRUD operations for all 50+ database tables
 - Dashboard statistics
 - Search and pagination support
-
-## License
-
-MIT
