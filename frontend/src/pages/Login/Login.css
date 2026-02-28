@@ -1,0 +1,157 @@
+.login-page {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Left panel — dark with violet accent */
+.login-left {
+    background: var(--gray-900);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 48px;
+}
+
+.ll-content {
+    max-width: 420px;
+    margin: auto 0;
+}
+
+.ll-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 48px;
+}
+
+.ll-logo {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius);
+    background: var(--primary-600);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ll-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+.ll-content h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+}
+
+.ll-content>p {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    color: #a8a29e;
+    margin-bottom: 48px;
+}
+
+.ll-features {
+    display: flex;
+    gap: 40px;
+}
+
+.ll-feat-num {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--primary-500);
+    line-height: 1;
+}
+
+.ll-feat-text {
+    font-size: 0.75rem;
+    color: #78716c;
+    margin-top: 6px;
+    font-weight: 500;
+}
+
+.ll-footer {
+    font-size: 0.75rem;
+    color: #57534e;
+    padding-top: 24px;
+}
+
+/* Right panel — form */
+.login-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    background: var(--white);
+}
+
+.lr-card {
+    width: 100%;
+    max-width: 360px;
+}
+
+.lr-card h2 {
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+}
+
+.lr-desc {
+    font-size: 0.875rem;
+    color: var(--gray-500);
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+.lr-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.lr-submit {
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+    margin-top: 4px;
+}
+
+.lr-switch {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.8125rem;
+    color: var(--gray-500);
+}
+
+.lr-switch button {
+    color: var(--primary-600);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.lr-switch button:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+    .login-page {
+        grid-template-columns: 1fr;
+    }
+
+    .login-left {
+        display: none;
+    }
+
+    .login-right {
+        padding: 32px 24px;
+    }
+}

@@ -1,0 +1,62 @@
+/* DataPage styles */
+
+.record-count {
+    font-size: 0.8125rem;
+    color: var(--gray-400);
+}
+
+.table-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.table-skeleton {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.skel-row {
+    display: flex;
+    gap: 20px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--gray-100);
+}
+
+.skel-row:last-child {
+    border-bottom: none;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 2px;
+    justify-content: center;
+}
+
+.action-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gray-400);
+    transition: all 0.12s;
+}
+
+.action-btn.edit:hover {
+    color: var(--primary-600);
+    background: var(--primary-50);
+}
+
+.action-btn.delete:hover {
+    color: var(--red-500);
+    background: var(--red-50);
+}
